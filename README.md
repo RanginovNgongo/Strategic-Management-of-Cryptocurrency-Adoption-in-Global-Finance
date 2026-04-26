@@ -1,4 +1,3 @@
-# README: Revision Notes for Chapter 2
 **Student Name:** Ranginov Ngongo
 **Thesis Title:** Strategic Management of Cryptocurrency Adoption in Global Finance
 
