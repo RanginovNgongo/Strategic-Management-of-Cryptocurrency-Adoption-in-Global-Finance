@@ -1,21 +1,25 @@
-**Student Name:** Ranginov Ngongo
-**New Title:** Strategic Management of Cryptocurrency Adoption in Global Finance
+# Comparative Analysis of Asset Volatility and Correlation: Cryptocurrencies vs. S&P 500
 
-## Summary of Revisions
-This document summarizes how I have addressed the feedback provided by the supervisor. The focus was to pivot the thesis from a general finance overview to a Management-specific study.
+## Project Overview
+This project provides a quantitative analysis of the relationship between major cryptocurrencies (Bitcoin and Ethereum) and the traditional stock market (S&P 500). Using Python and the `yfinance` API, the study explores daily return distributions, descriptive statistics, and Pearson correlation coefficients to assess whether digital assets serve as diversifiers or move in tandem with traditional equities.
 
-### 1. Structural Corrections
-* **Chapter Heading:** Changed from Chapter 4 to Chapter 2 as requested.
-* **Terminology:** Updated "Methodology" to "Methods".
+## Key Features
+- **Automated Data Retrieval:** Fetches real-time historical data from Yahoo Finance.
+- **Descriptive Statistics:** Calculation of mean returns, standard deviation (volatility), and min/max moves.
+- **Correlation Matrix:** Quantification of the relationship between BTC, ETH, and the S&P 500.
+- **Professional Visualizations:** - Cumulative Growth (Log Scale)
+  - Volatility Comparison Bar Charts
+  - Daily Return Distributions
 
-### 2. Management Alignment
-* **Research Questions:** Re-focused all questions on how organizations and management teams adapt to digital assets.
-* **Management Scope:** Shifted the focus from market price "impacts" to the "strategic management" of these assets.
+## Technical Stack
+- **Language:** Python 3.x
+- **Libraries:** - `pandas`: Data manipulation
+  - `yfinance`: Financial data acquisition
+  - `matplotlib` & `seaborn`: Data visualization
+  - `scipy`: Statistical testing (Pearson Correlation)
 
-### 3. Quantitative Methods (GARCH Removal)
-* **Model Change:** Removed the GARCH model as it was outside the curriculum. 
-* **New Model:** Replaced with a Multiple Linear Regression (OLS) using event dummy variables, following the methodology in Wooldridge (2019).
-* **Statistical Rigor:** Specified the use of Pearson Correlation and confirmed the use of the Jarque-Bera test for normality of errors.
+## Installation & Usage
+To run the analysis locally, ensure you have the necessary libraries installed:
 
-### 4. Qualitative Integration
-* **Logic:** Clarified that the interviews (qualitative) were used to explain the patterns found in the market data (quantitative), ensuring a cohesive mixed-method design.
+```bash
+pip install pandas matplotlib yfinance scipy seaborn
